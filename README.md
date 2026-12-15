@@ -32,7 +32,7 @@ Total: **2,841** lines of code across **15** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.0.43` (2026-10-02)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-14
 - **Assets in release**: 16
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **2,841** lines of code across **15** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 546 · **Open PRs**: 7 · **Closed issues**: 6 · **Open issues**: 0 · **Commits**: 677
+- **Releases**: 39 · **Merged PRs**: 548 · **Open PRs**: 5 · **Closed issues**: 6 · **Open issues**: 0 · **Commits**: 679
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 17 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-19 | 19 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-24 | 24 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-18 | 17 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-20 | 19 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-25 | 24 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for inspect-cert-chain lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:34:22Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:35:41Z._
