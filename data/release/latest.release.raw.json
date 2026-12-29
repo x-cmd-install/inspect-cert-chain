@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 113,
       "digest": "sha256:7367df3972e03b12cb2ef27037ff22dbfead5215db2c4934c8ef2a669fa0a39d",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-10-02T17:29:35Z",
       "updated_at": "2026-10-02T17:29:35Z",
       "browser_download_url": "https://github.com/x52dev/inspect-cert-chain/releases/download/v0.0.43/inspect-cert-chain-aarch64-apple-darwin.sha256"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2199564,
       "digest": "sha256:5090835d0ba221234e234cf530c5f8ec2e74b7590e93ed6cc839efd7cdca358e",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-10-02T17:29:35Z",
       "updated_at": "2026-10-02T17:29:35Z",
       "browser_download_url": "https://github.com/x52dev/inspect-cert-chain/releases/download/v0.0.43/inspect-cert-chain-aarch64-apple-darwin.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 119,
       "digest": "sha256:90306605fc8e346eb46d6e01822289a426cdf62b148ac81d28706117e5813bd0",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-02T17:30:15Z",
       "updated_at": "2026-10-02T17:30:16Z",
       "browser_download_url": "https://github.com/x52dev/inspect-cert-chain/releases/download/v0.0.43/inspect-cert-chain-aarch64-unknown-linux-musl.sha256"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2441717,
       "digest": "sha256:886341cb49760f0c1fc3dd910d28e73ad268a0a18103cd4c99c0a34d70fa0949",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-10-02T17:30:15Z",
       "updated_at": "2026-10-02T17:30:16Z",
       "browser_download_url": "https://github.com/x52dev/inspect-cert-chain/releases/download/v0.0.43/inspect-cert-chain-aarch64-unknown-linux-musl.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 2557521,
       "digest": "sha256:3d66c51757a5f1439822b89e89a46f4a9ce09ec0b4a673db86987adbde34f70d",
-      "download_count": 90,
+      "download_count": 91,
       "created_at": "2026-10-02T17:29:58Z",
       "updated_at": "2026-10-02T17:29:59Z",
       "browser_download_url": "https://github.com/x52dev/inspect-cert-chain/releases/download/v0.0.43/inspect-cert-chain-x86_64-unknown-linux-gnu.tar.gz"
